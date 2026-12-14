@@ -118,8 +118,8 @@ Technologies: Python, Streamlit, Pandas, Machine Learning.
 
 I'm always interested in connecting with developers, learning from others, collaborating on projects, and exploring new opportunities.
 
-- 💼 LinkedIn: "Add your LinkedIn URL" (https://www.linkedin.com/in/mufliya-kaunen-622150322?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- 📧 Email: "Add your email address" (mailto: mufliya.kaunen.22.2005@gmail.com)
+- 💼 LinkedIn: (https://www.linkedin.com/in/mufliya-kaunen-622150322?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- 📧 Email: (mailto: mufliya.kaunen.22.2005@gmail.com)
 
 ---
 
